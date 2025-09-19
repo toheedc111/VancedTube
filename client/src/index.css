@@ -138,7 +138,7 @@
 }
 
 .prose a {
-  @apply text-primary hover:text-primary/80 transition-colors;
+  @apply text-primary hover:opacity-80 transition-colors;
 }
 
 /* Custom scrollbar for webkit browsers */
