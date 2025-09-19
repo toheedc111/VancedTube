@@ -53,7 +53,7 @@ export class MemStorage implements IStorage {
 
   private seedData() {
     // Seed articles with semantic keyword content
-    const sampleArticles: (InsertArticle & { id: string })[] = [
+    const sampleArticles: Article[] = [
       {
         id: randomUUID(),
         title: "YouTube Vanced APK Download 2025 - Complete Guide with Latest Features",
@@ -93,7 +93,7 @@ export class MemStorage implements IStorage {
     });
 
     // Seed guides
-    const sampleGuides: (InsertGuide & { id: string })[] = [
+    const sampleGuides: Guide[] = [
       {
         id: randomUUID(),
         title: "How to Install YouTube Vanced on Android 15",
@@ -118,7 +118,7 @@ export class MemStorage implements IStorage {
     });
 
     // Seed FAQs
-    const sampleFAQs: (InsertFAQ & { id: string })[] = [
+    const sampleFAQs: FAQ[] = [
       {
         id: randomUUID(),
         question: "Is YouTube Vanced safe to download and use?",
@@ -144,7 +144,7 @@ export class MemStorage implements IStorage {
     });
 
     // Seed downloads
-    const sampleDownloads: (InsertDownload & { id: string })[] = [
+    const sampleDownloads: Download[] = [
       {
         id: randomUUID(),
         name: "YouTube Vanced",
